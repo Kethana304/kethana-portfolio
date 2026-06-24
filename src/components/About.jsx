@@ -11,16 +11,12 @@ function About() {
         </h2>
 
         <p className="text-lg text-slate-300 leading-8">
-          I am an Artificial Intelligence & Data Science graduate
-          passionate about developing intelligent systems that solve
-          real-world problems.
-
-          My interests include Machine Learning, Agentic AI,
-          Retrieval-Augmented Generation (RAG), Cloud Deployment,
-          and scalable AI applications.
-
-          I have hands-on experience building AI systems using
-          Python, FastAPI, LangChain, AWS, and React.
+          I'm an AI & Data Science graduate from SDM Institute of Technology, where I 
+          completed a research internship at NITK Surathkal on Integer Programming 
+          Models for Feature Selection in ML. I build production AI systems — from 
+          RAG pipelines deployed on AWS to agentic workflows — using Python, FastAPI, 
+          LangChain, and CI/CD. I also run a Kannada-language YouTube channel teaching 
+          ML concepts, because explaining ideas clearly is how I learn them best.
         </p>
 
       </div>
