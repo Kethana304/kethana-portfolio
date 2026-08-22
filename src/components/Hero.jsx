@@ -39,7 +39,7 @@ function Hero() {
             View Projects
           </a>
            <a
-                href="/resume.pdf"
+                href="/KethanaH_Resume.pdf"
                 download
                 className="px-6 py-3 border border-cyan-500 rounded-lg hover:bg-cyan-500"
             >

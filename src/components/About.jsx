@@ -11,12 +11,16 @@ function About() {
         </h2>
 
         <p className="text-lg text-slate-300 leading-8">
-          I'm an AI & Data Science graduate from SDM Institute of Technology, where I 
-          completed a research internship at NITK Surathkal on Integer Programming 
-          Models for Feature Selection in ML. I build production AI systems — from 
-          RAG pipelines deployed on AWS to agentic workflows — using Python, FastAPI, 
-          LangChain, and CI/CD. I also run a Kannada-language YouTube channel teaching 
-          ML concepts, because explaining ideas clearly is how I learn them best.
+          I'm an AI & Data Science graduate from SDM Institute of Technology, 
+          where I completed a research internship at NITK Surathkal on Integer 
+          Programming Models for Feature Selection in ML. I build applied AI 
+          systems end-to-end — from retrieval-augmented generation pipelines 
+          and document intelligence tools combining OCR and LLMs, to agentic 
+          workflows and MCP-based integrations — using Python, FastAPI, 
+          LangChain, and AWS. I previously worked at CoReason, a health-tech 
+          company, on legacy prompt migration and agent complexity management 
+          systems, and I care about building things that are both technically 
+          sound and genuinely usable.
         </p>
 
       </div>

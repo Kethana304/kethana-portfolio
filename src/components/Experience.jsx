@@ -7,7 +7,7 @@ function Experience() {
         <div className="bg-slate-900 p-8 rounded-xl border border-slate-800 mb-8">
           <h3 className="text-2xl font-bold">GenAI / Backend Intern</h3>
           <p className="text-cyan-400 mt-2">CoReason</p>
-          <p className="text-slate-400 mt-2">2026 – Present</p>
+          <p className="text-slate-400 mt-2">Jul 2026 – Aug 2026</p>
           <ul className="mt-6 space-y-3 text-slate-300">
             <li>
               • Worked on a multi-phase legacy prompt migration and agent
